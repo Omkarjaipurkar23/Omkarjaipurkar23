@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I’m Omkar Jaipurkar 👋
 
-<!--
-**Omkarjaipurkar23/Omkarjaipurkar23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final year AI & Data Science student who builds web apps and explores AI/ML.
+Currently working with the MERN stack and experimenting with AI-powered features.
 
-Here are some ideas to get you started:
+Skills :
+JavaScript | Python | React | Node.js | Express | MongoDB | ML | NLP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects :
+PickSportz – Turf booking & team matching platform (MERN)
+Student Management System – Production-level React app
+Movie Recommendation System – Content-based filtering
+
+Extras :
+Tech Lead – Code Club
+Hackathon Finalist (COEP Pune)
